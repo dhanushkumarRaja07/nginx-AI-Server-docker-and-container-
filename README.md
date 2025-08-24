@@ -13,6 +13,7 @@ Make sure you have the following installed:
 🌐 Nginx – Used inside the container as the web server.
 
 ⚙️ Setup Instructions
+
 🔗 Clone the Repository
 git clone https://github.com/<your-username>/AI-Nginx-Docker-Server.git
 cd AI-Nginx-Docker-Server
